@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=My Machine
+Comment=Your photos and writing, read by your own machine
+Exec=my-machine
+Icon=my-machine
+Terminal=false
+Categories=Utility;Office;
+StartupNotify=true

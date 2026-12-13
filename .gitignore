@@ -1,0 +1,6 @@
+# Your data never travels: the vault (your files, extracted text, frames) stays home.
+vault/
+__pycache__/
+*.pyc
+# Generated local test media
+sample_media/
