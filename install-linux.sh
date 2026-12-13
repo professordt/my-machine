@@ -11,6 +11,13 @@ ROOT=$(pwd)
 mkdir -p ~/.local/bin ~/.local/share/applications \
          ~/.local/share/icons/hicolor/scalable/apps
 cp assets/my-machine.svg ~/.local/share/icons/hicolor/scalable/apps/my-machine.svg
+# The O-FACE sizes: each size lands in its hicolor shelf so every panel,
+# menu, and desktop grid finds the right little face automatically.
+for size in 16 32 48 64 128 256; do
+  mkdir -p ~/.local/share/icons/hicolor/${size}x${size}/apps
+  cp assets/icon-sizes/my-machine-${size}.png \
+     ~/.local/share/icons/hicolor/${size}x${size}/apps/my-machine.png
+done
 cat > ~/.local/bin/my-machine <<EOF
 #!/bin/sh
 cd "$ROOT" || exit 1
